@@ -49,6 +49,9 @@
     }
   },
   "ext": {
+    "nsfw": {
+      "reason": "含猎奇读时动画"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
