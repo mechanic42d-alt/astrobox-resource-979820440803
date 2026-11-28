@@ -3,7 +3,7 @@
     "id": "979820440803",
     "restype": "watchface",
     "name": "可爱奶娃",
-    "description": "## 切换表盘须知\n**爱心亮起时，长按用于读时，无法长按切换表盘。松手后请静置约 15 秒，等爱心消失，再长按切换。**\n\n轻点奶娃的肚子，小爱心就会出现。再按住肚子，大眼睛会显示时间，松手即回弹。熄屏后保留简洁的数字时间。\n\n适配小米手环 10、10 NFC、11 和 11 NFC。",
+    "description": "## 切换表盘须知\n**爱心亮起时，长按用于读时，无法长按切换表盘。松手后请静置约 15 秒，等爱心消失，再长按切换。**\n\n快速连续点奶娃的肚子三下，才能激活爱心。爱心亮起后，再按住肚子，大眼睛会显示时间，松手即回弹。熄屏后保留简洁的数字时间。\n\n适配小米手环 10、10 NFC、11 和 11 NFC。",
     "preview": [
       "media/03-轻点亮肚肚.webp",
       "media/04-捏捏看时间.webp",
@@ -29,22 +29,22 @@
   "downloads": {
     "xmb10": {
       "version": "1.0.0",
-      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r24.bin",
+      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r25.bin",
       "versionCode": 65536
     },
     "xmb10nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r24.bin",
+      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r25.bin",
       "versionCode": 65536
     },
     "xmb11": {
       "version": "1.0.0",
-      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r24.bin",
+      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r25.bin",
       "versionCode": 65536
     },
     "xmb11nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r24.bin",
+      "file_name": "downloads/奶娃-挤挤时间-小米手环11-r25.bin",
       "versionCode": 65536
     }
   },
